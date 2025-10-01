@@ -14,3 +14,12 @@ public class AegisInventoryApplication {
     }
 
 }
+//Please create and provide the corresponding README.md, Dockerfile and in main/java/com/example/aegisinventoryProductController.java, ProductService.java files
+//
+//And also there were no directories created for entity and repository in test/java/com/example/aegisinventory so are they not needed?
+//
+//And if they are needed Please create and provide the files for them too
+//
+//And also there were no directories created for entity and repository in src/test/java/com/example/aegisinventory so are they not needed?
+//
+//And if they are needed Please create and provide the files for them too
