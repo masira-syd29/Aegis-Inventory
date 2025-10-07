@@ -85,3 +85,4 @@ public class ProductService {
         return false;
     }
 }
+//I would any day choose being seen as naive over having double standards and not doing anything in the face of injustice
