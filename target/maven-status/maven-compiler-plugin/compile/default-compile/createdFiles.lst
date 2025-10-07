@@ -1,0 +1,5 @@
+com\example\aegisinventory\repository\ProductRepository.class
+com\example\aegisinventory\service\ProductService.class
+com\example\aegisinventory\AegisInventoryApplication.class
+com\example\aegisinventory\controller\ProductController.class
+com\example\aegisinventory\entity\Product.class
